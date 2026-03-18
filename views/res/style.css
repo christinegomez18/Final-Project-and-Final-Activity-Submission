@@ -1,0 +1,183 @@
+html,body{
+    background-image: url('Background 6.png');
+    background-size: 100%;
+    font-family: 'Quicksand', sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+.reg-form{
+    background-color: lightblue;
+    width: 25%;
+    padding: 2em;
+    margin: 1em auto;
+    border-radius: 50px;
+    box-shadow: 2px 2px 5px 2px #11666677;
+}
+input{
+    width: 95%;
+    margin: 1em auto;
+    margin-top: 0em;
+    padding: .5em .2em;
+}
+label{
+    font-size: .8em;
+    color: #337777;
+}
+input[type='submit']{
+    width: 97.5%;
+    background-color: #ee6666;
+    color: #fffefe;
+    outline: none;
+    border: none;
+    padding: .8em .2em;
+    border-radius: 2px;
+}
+input[type='submit']:hover{
+    background-color: #aa4444;
+    color: #fffefe;
+}
+.nav{
+    background-color: lightblue;
+    margin: 15px;
+    max-height: 50px;
+    border-radius: 20px;
+    flex-direction: row;
+    display: flex;
+    box-shadow: 3px 3px 5px 2px black;
+    
+}
+.nav-right{
+    display: block;
+    width: 20%;
+    margin: 0px;
+    margin-left: auto;
+    text-align: left;
+}
+.nav-left{
+    display: block;
+    width: 20%;
+    margin-right: auto;
+}
+.nav-right ul{
+    list-style-type: none;
+    margin: 0px;
+}   
+.nav-right li{
+    display: inline-block;
+    padding: 1em;
+}
+.nav-right li:hover{
+    background-color: #abefef;
+}
+.nav-left{
+    display: inline-block;
+    width: 70%;
+    margin-right: auto;
+    text-align: left;
+}
+.nav-left ul{
+    list-style-type: none;
+    margin: 0px;
+}
+.nav-left li{
+    display: inline-block;
+    padding: 1em;
+}
+.nav-left li:hover{
+    background-color: #abefef;
+}
+.logo{
+    background-image: url('gomez-butterfly-removebg-preview.png');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;  
+}
+a{
+    text-decoration: none;
+    color: #116666;
+}
+.title{
+    text-align: center;
+    color: #116666;
+    font-size: 1.5em;
+}
+.alert{
+    text-align: center;
+    color: #ee6666;
+    font-size: 1em;
+}
+.container{position: relative;
+    margin: 1em auto;
+    min-height: 50vh;
+    min-width: 50vh;
+    width: 90%;
+    background-size: cover;
+    background-color: #bbffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px 2px #11666677;
+}
+.banner{width: 100%;
+    background-image: url('sunset.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 20vh;
+}
+#banner-propic{background-color: #fffefe;
+    background-image: url(https://scontent.fceb1-1.fna.fbcdn.net/v/t39.30808-6/646760158_2028290314774676_3581088887167436605_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=1d70fc&_nc_eui2=AeGvTVBYk2s4xjZjVbj3PBlkVT5Rkr9vpsBVPlGSv2-mwHMzaGRjtMw422uo0bHWk5y3-MfnY7FnV439TsfkSQ1v&_nc_ohc=zckJF1J879cQ7kNvwHnd7gG&_nc_oc=Admo4VVHhGkEaXLuvdQQ3_zoq8TxLRdAwuy6P0pfKyp_qkQWKU49StXfkvcV6P9Zecg&_nc_zt=23&_nc_ht=scontent.fceb1-1.fna&_nc_gid=xpKSqxXACxFUQj9mjADl1Q&_nc_ss=8&oh=00_AfylS6u6GeFxSVOXk3HjHQJUjRelfbIBBwWd2_SOaly9_w&oe=69C008B8);
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    top: 10vh;
+    left: 10vh;
+    box-shadow: 2px 2px 5px 2px #11666677;
+}
+#banner-name{ position: absolute;
+    top:15vh;
+    left:32vh;
+    font-size: 2em;
+    color: #0A3D62;
+}
+.post-container{overflow:hidden;
+    width: 50%;
+    margin: auto;
+    margin-top: 10vh;
+    overflow: hidden;
+}
+#post-area{
+    width: 100%;
+    resize: none;
+    box-sizing: border-box;
+    border-radius: 50px;
+    padding: 1em 1em;
+}
+#post-btn{margin: 1em auto;
+    width: 100%}
+.post{
+    width: 100%;
+    border: solid .5px;
+    border-color: #337777;
+    border-radius: 15px;
+    padding: .5em;
+    border-radius: 5px;
+    color: #337777;
+}
+.post-content{
+    margin-left: 2em;
+    margin-top: .5em;
+}
+.timeline-container{
+    position: relative;
+    margin: 1em auto;
+    min-height: 40vh;
+    min-width: 50vh;
+    width: 60%;
+    background-color: #bbffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px 2px #11666677;
+    padding: 2em;
+}
